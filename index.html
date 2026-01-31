@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ScanPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #1A0B2E;
+            --surface-dark: #0D0C1D;
+            --surface-card: #1C1B2E;
+            --primary-purple: #5B3CDB;
+            --accent-cyan: #00D4FF;
+            --text-primary: #FFFFFF;
+            --text-secondary: #B8B8D0;
+            --text-muted: #6B6B80;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--surface-dark);
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--surface-dark) 100%);
+            color: var(--text-secondary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #FFFFFF, var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .last-updated {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .content-card {
+            background: var(--surface-card);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            margin: 40px 0 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background: var(--primary-purple);
+            margin-right: 15px;
+            border-radius: 2px;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--accent-cyan);
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .content-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: January 31, 2026</p>
+        </header>
+
+        <main class="content-card">
+            <section>
+                <h2>Introduction</h2>
+                <p>Welcome to <span class="highlight">ScanPro</span>, a professional document scanning application developed by Antigravity. Your privacy is our top priority, and we are committed to protecting the data you scan and store with our application.</p>
+            </section>
+
+            <section>
+                <h2>Information We Collect</h2>
+                <p>ScanPro is designed to be a "Privacy-First" tool. Most processing happens directly on your device:</p>
+                <ul>
+                    <li><span class="highlight">Camera Data:</span> We access your camera only to capture document images. We do NOT record or stream your camera feed.</li>
+                    <li><span class="highlight">Captured Images:</span> All documents you scan are stored locally on your device unless you choose to enable Cloud Sync.</li>
+                    <li><span class="highlight">OCR Content:</span> Our Text Recognition (OCR) is performed using localized AI engines. Your text data never leaves your device for processing.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Cloud Sync & Storage</h2>
+                <p>If you choose to sign in and enable Cloud Sync, we use <span class="highlight">Google Firebase</span> to safely store and synchronize your documents across your devices. This data is encrypted and only accessible by you via your authenticated account.</p>
+            </section>
+
+            <section>
+                <h2>Data Security</h2>
+                <p>We implement industry-standard security measures including:</p>
+                <ul>
+                    <li>Local Biometric Authentication (Face ID / Fingerprint) to secure the app.</li>
+                    <li>End-to-end encryption for cloud transfers.</li>
+                    <li>Secure local sandboxing to prevent other apps from accessing your documents.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Third-Party Services</h2>
+                <p>We use the following specialized services to provide our functionality:</p>
+                <ul>
+                    <li><span class="highlight">Google ML Kit:</span> For high-precision offline text recognition.</li>
+                    <li><span class="highlight">Firebase:</span> For optional cloud backup and authentication.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact our privacy team at:</p>
+                <p><span class="highlight">privacy@antigravity.dev</span></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Antigravity. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
